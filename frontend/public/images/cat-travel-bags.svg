@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECE5DA"/>
+      <stop offset="100%" stop-color="#DDD2C2"/>
+    </linearGradient>
+    <linearGradient id="stone" x1="120" y1="440" x2="680" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D7CCB9"/>
+      <stop offset="100%" stop-color="#C5B8A3"/>
+    </linearGradient>
+    <linearGradient id="duffle" x1="180" y1="220" x2="580" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#223042"/>
+      <stop offset="100%" stop-color="#141E2B"/>
+    </linearGradient>
+    <linearGradient id="trim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A66A3E"/>
+      <stop offset="100%" stop-color="#784624"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#2E2419" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Travertine Plinth -->
+  <rect x="110" y="438" width="580" height="72" rx="4" fill="url(#stone)" filter="url(#shadow)"/>
+  <line x1="110" y1="440" x2="690" y2="440" stroke="#EFE9DF" stroke-width="2"/>
+  <!-- Contact shadow -->
+  <ellipse cx="400" cy="436" rx="220" ry="12" fill="#2A2016" fill-opacity="0.22"/>
+  <!-- Structured Duffle Bag -->
+  <g filter="url(#shadow)">
+    <!-- Back handles -->
+    <path d="M295 235 C295 168, 505 168, 505 235" stroke="url(#trim)" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <path d="M295 235 C295 168, 505 168, 505 235" stroke="#BA7D4F" stroke-width="4" stroke-linecap="round" fill="none" stroke-dasharray="6 8" opacity="0.5"/>
+    <!-- Main body -->
+    <rect x="175" y="228" width="450" height="206" rx="44" fill="url(#duffle)"/>
+    <!-- Side leather gusset panels -->
+    <rect x="175" y="252" width="48" height="162" rx="20" fill="url(#trim)"/>
+    <rect x="577" y="252" width="48" height="162" rx="20" fill="url(#trim)"/>
+    <!-- Top zipper welt -->
+    <rect x="215" y="226" width="370" height="10" rx="5" fill="#784624"/>
+    <line x1="225" y1="231" x2="575" y2="231" stroke="#C89B54" stroke-width="2.5" stroke-dasharray="4 3"/>
+    <!-- Vertical harness straps -->
+    <rect x="275" y="230" width="28" height="202" rx="6" fill="url(#trim)"/>
+    <rect x="497" y="230" width="28" height="202" rx="6" fill="url(#trim)"/>
+    <!-- Stitch accents -->
+    <rect x="281" y="236" width="16" height="190" rx="3" stroke="#D5A67B" stroke-width="1.2" stroke-dasharray="4 4" fill="none" opacity="0.6"/>
+    <rect x="503" y="236" width="16" height="190" rx="3" stroke="#D5A67B" stroke-width="1.2" stroke-dasharray="4 4" fill="none" opacity="0.6"/>
+    <!-- Brass buckles -->
+    <rect x="271" y="348" width="36" height="22" rx="4" fill="#C49A52" stroke="#8C672A" stroke-width="2"/>
+    <rect x="493" y="348" width="36" height="22" rx="4" fill="#C49A52" stroke="#8C672A" stroke-width="2"/>
+    <!-- Front luggage tag -->
+    <rect x="372" y="270" width="56" height="72" rx="6" fill="url(#trim)"/>
+    <rect x="380" y="280" width="40" height="52" rx="3" stroke="#D5A67B" stroke-width="1.2" fill="none" opacity="0.5"/>
+    <!-- Handle grip wrap -->
+    <rect x="358" y="168" width="84" height="26" rx="8" fill="#6B3D1E"/>
+    <rect x="364" y="172" width="72" height="18" rx="5" stroke="#C89B54" stroke-width="1.5" fill="none" opacity="0.45"/>
+  </g>
+</svg>

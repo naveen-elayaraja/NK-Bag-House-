@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="100%" stop-color="#DDD2C1"/>
+    </linearGradient>
+    <linearGradient id="bench" x1="120" y1="440" x2="1080" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8B49A"/>
+      <stop offset="100%" stop-color="#A88E70"/>
+    </linearGradient>
+    <linearGradient id="navyRoll" x1="160" y1="210" x2="480" y2="440" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#223246"/>
+      <stop offset="100%" stop-color="#141E2B"/>
+    </linearGradient>
+    <linearGradient id="cognacSwatch" x1="520" y1="260" x2="860" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A66A3E"/>
+      <stop offset="100%" stop-color="#784624"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#2D2216" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#wall)"/>
+  <!-- Soft architectural window light ray -->
+  <polygon points="0,0 420,0 760,675 180,675" fill="#FFFFFF" fill-opacity="0.22"/>
+  <!-- Craft Workbench Surface -->
+  <rect x="90" y="450" width="1020" height="165" rx="6" fill="url(#bench)" filter="url(#shadow)"/>
+  <line x1="90" y1="452" x2="1110" y2="452" stroke="#E8DAC6" stroke-width="2"/>
+  <!-- Heavy Canvas Fabric Roll -->
+  <g filter="url(#shadow)">
+    <rect x="165" y="255" width="320" height="190" rx="22" fill="url(#navyRoll)"/>
+    <ellipse cx="485" cy="350" rx="28" ry="95" fill="#2A3B52"/>
+    <ellipse cx="485" cy="350" rx="16" ry="56" fill="#D4C7B4"/>
+    <ellipse cx="485" cy="350" rx="7" ry="26" fill="#8C7B68"/>
+  </g>
+  <!-- Structured Pattern Panel & Stitch Line -->
+  <g filter="url(#shadow)">
+    <rect x="530" y="285" width="305" height="195" rx="12" fill="url(#cognacSwatch)" transform="rotate(-4 680 380)"/>
+    <rect x="546" y="301" width="273" height="163" rx="6" stroke="#D9A87E" stroke-width="1.8" stroke-dasharray="7 5" fill="none" transform="rotate(-4 680 380)" opacity="0.8"/>
+  </g>
+  <!-- Industrial Thread Spools -->
+  <g filter="url(#shadow)">
+    <rect x="890" y="245" width="70" height="195" rx="8" fill="#1C2938"/>
+    <rect x="882" y="238" width="86" height="14" rx="4" fill="#D5C7B2"/>
+    <rect x="882" y="434" width="86" height="14" rx="4" fill="#D5C7B2"/>
+    <rect x="985" y="285" width="64" height="155" rx="8" fill="#9A5F36"/>
+    <rect x="978" y="278" width="78" height="12" rx="4" fill="#D5C7B2"/>
+    <rect x="978" y="436" width="78" height="12" rx="4" fill="#D5C7B2"/>
+  </g>
+</svg>

@@ -69,6 +69,12 @@ Open a pull request for review before merging. Use descriptive commit messages a
 
 ## Current Scope
 
-The frontend foundation and project documentation are in place. The actual UI build should begin after the customer reference design, product catalogue, approved content, and enquiry requirements have been reviewed.
+The Next.js 16 frontend application is implemented in `frontend/` with a structured sample catalogue, category pages, product details, WhatsApp integration, and bulk/custom enquiry validation APIs. Product inventory, verified specifications, contact details, and admin/database requirements remain pending final business approval before production launch.
 
-Backend services, database integration, storage, and deployment configuration will be documented when those decisions are finalized.
+## Vercel Deployment
+
+1. Import the `NK-Bag-House-` GitHub repository in [Vercel](https://vercel.com).
+2. Set the **Root Directory** to `frontend`.
+3. Keep the default Next.js build settings (`npm run build`).
+4. Configure optional environment variables from `frontend/.env.example` (`NEXT_PUBLIC_SITE_URL`, `NEXT_PUBLIC_BUSINESS_PHONE`, `NEXT_PUBLIC_WHATSAPP_NUMBER`, `NEXT_PUBLIC_BUSINESS_EMAIL`, `NEXT_PUBLIC_BUSINESS_ADDRESS`, `NEXT_PUBLIC_BUSINESS_HOURS`, `RESEND_API_KEY`, `ENQUIRY_NOTIFICATION_EMAIL`, `BACKEND_API_URL`) once approved by the business.
+5. Every subsequent push to `main` automatically triggers a new Vercel deployment.
